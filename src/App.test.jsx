@@ -5,6 +5,6 @@ import App from './App';
 describe('App Component', () => {
   it('renders heading', () => {
     render(<App />);
-    expect(document.body.textContent).toBeTruthy();
+    expect(document.body.textContent).toBe(false);
   });
 });
